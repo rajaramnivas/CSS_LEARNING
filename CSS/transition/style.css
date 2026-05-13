@@ -1,0 +1,110 @@
+body{
+    display:grid;
+    place-item:center;
+}
+#trans{
+    height:150px;
+    width:300px;
+    background-color:aqua;
+    transition-property: width;
+    transition-duration:4s;
+    transition-delay:0.5s;
+    transition-timing-function:linear;
+}
+#trans:hover{
+    width:600px;
+}
+#translate{
+    height:150px;
+    width:300px;
+    background-color:violet;
+}
+#translate:hover{
+    /*transform:translateX(25px);*/
+    /*transform:translateY(50px);*/
+    transform: translate(25px,50px);
+}
+#rotate{
+    height: 150px;
+    width:300px;
+    background-color:orange;
+    margin-top: 100px;
+    transform:translateY(2
+    
+    00px);
+}
+#rotate:hover{
+    transform: rotateX(180deg);
+    transform: rotateY(180deg);
+}
+#scale{
+    height: 300px;
+    width:120px;
+    background-color:rgb(138px, 10px, 138px);
+   
+}
+#scale:hover{
+  /*  transform: scaleX(0.7);
+    transform: scaleY(1.2);*/
+     transform: scale(0.7,1.2);
+}
+#skew{
+    width: 300px;
+    height: 120px;
+    background-color: rgb(10, 23, 138);
+}
+#skew:hover{
+    /* transform: skewX(160deg); */
+    /* transform: skewY(165deg); */
+    transform: skew(60deg);
+}
+#transiform{
+    width: 300px;
+    height: 120px;
+    background-color: rgb(138, 10, 91);
+    font-size: 24px;
+    color: white;
+    display: grid;
+    place-items: center;
+
+    transition-property: transform;
+    transition-duration: 8s;
+    transition-delay: 0.5s;
+    transition-timing-function: linear;
+    /* transition: transform 6s linear 1s; */
+}
+#transiform:hover{
+    /* transform: rotateX(180deg); */
+    /* transform: rotateY(180deg); */
+    /* transform: scale(0.4); */
+    transform: skew(45deg);
+}
+
+/* --------------------- */
+
+
+#anime{
+    width: fit-content;
+    height: fit-content;
+    background-color: tomato;
+    font-size: 28px;
+    padding: 10px;
+
+    animation-name: rotateElement;
+    animation-duration: 6s;
+    animation-delay: 1s;
+    animation-timing-function: linear;
+    animation-iteration-count: 3;
+}
+
+@keyframes rotateElement{
+    from{
+        transform: rotate(15deg);
+        background-color: chocolate;
+    }
+    to{
+        transform: rotate(360deg);
+        background-color: blue;
+    }
+
+}

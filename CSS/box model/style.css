@@ -1,0 +1,27 @@
+h1{
+    text-align: center;
+    font-size: 5rem;
+    font-family: 'Courier New', Courier, monospace;
+
+    /*border-style: solid;
+    boder-style: solid;
+    boder-width: 5px;
+    boder-color: blue;*/
+
+     border: 5px solid blue;
+     border-radius: 50px 150px 40px 10px;
+     border-radius: 50px 150px;
+     /*border-radius: 100px;*/
+     margin: 250px 10px 10px 10px;
+}
+p{
+    font-size: 3rem;
+    font-family: 'courier new', 'Courier New', Courier, monospace;
+    font-weight: 700;
+    text-align: justify;
+
+      /* color: red; */
+     color: rgb(200,100,180); 
+     color: hsl(0, 62.1%, 81.4%); 
+     color: #08b249; 
+}

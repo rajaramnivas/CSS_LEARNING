@@ -1,0 +1,117 @@
+           /*universal selectors
+           
+            *{
+                color: red;
+                background-color:lightpink;
+            }
+            
+        /*element selector
+            h1{
+                text-align: center;   
+            }
+            p{
+                color: orange;
+            } 
+        /*Id name selector
+            #list{
+                background-color: lightblue;
+                width: 50%;
+                color: darkblue;
+            }*/
+        /*class selector*/
+        .paras{
+            color:blue;
+            font-size:24px;
+        }
+        #heading4{
+            color: blue;
+        }
+        .heading3{
+            color:green;
+        }
+        .ID selector{
+            color: aliceblue;
+        }
+        /*descentant combinator*/
+        section{
+            background-color: lightblue;
+        }
+        /*child combinator*/
+                section > p{
+            color: rgb(202, 132, 10);
+        }
+
+        section > div > span{
+            color: red;
+        }
+        section + p{
+            color: green;
+        }
+        /*subsequent sibling combinator*/
+        section ~ p{
+            color: purple;
+        }
+        /*pseudo-class selectors */
+        a:link{
+            color: red;
+            text-decoration: none;
+        }
+        a:active{
+            color:green;
+        }
+        a:visited{
+            color: blue;
+        }
+        a:hover{
+            color: tomato;
+            font-color: font family;
+        }
+        div > p:first-child {
+            background-color: red;
+            padding: 5px;
+        }
+        div > p:last-child {
+            background-color:green;
+            padding: 5px;
+        }
+        div > p:nth-child(3) {
+            background-color: blue;
+            padding: 5px;
+        }
+        div > p:nth-child(even) {
+            background-color: lightblue;
+            padding: 5px;
+        }
+        div > p:nth-child(odd) {
+            background-color: greenyellow;
+            padding: 5px;
+        }
+        h2::before{
+            content:'START_';
+            color:blue;
+
+        }
+        h2::after{
+            content:'_END';
+            color:blue;
+
+        }
+        p::first-letter{
+            color: red;
+            font-size: 30px;
+        }
+        p::first-line{
+            color: green;
+            font-size: 20px;
+        }
+        /*Attribute selector*/
+        input [type = "text"] {
+            width : 300px;
+            padding: 100px;
+            color: red;
+        }
+        input [type = "password"] {
+            width : 300px;
+            padding: 100px;
+            color: red;
+        }

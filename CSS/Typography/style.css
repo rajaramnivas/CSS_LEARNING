@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+#p1 {
+    font-family: sans-serif;
+    font-size: 100px;
+    font-weight: 400; 
+    color: aqua;
+}
+#p2 {
+    font-family: serif;
+    font-size: 75px;
+    font-weight: 400; 
+    color: blue;
+}
+#p3 {
+    font-family: monospace;
+    font-size: 50px;
+    font-weight: 400; 
+    color: green;
+}
+#p4 {
+    font-family: sans-serif;
+    font-size: 25px;
+    font-weight: 400; 
+    color: blue;
+}
+.para1 {
+     text-align: center; 
+    /*text-decoration: underline;
+    text-decoration:overline;
+    text-decoration-color: red;
+    text-decoration-style: wavy;
+    text-decoration-thickness: 3px;*/
+    text-decoration: underline wavy red 3px;
+}
+.para2 {
+    text-align: justify;
+    text-align-last: center;
+    text-indent: 200px;
+}
+.para3 {
+    /*text-transform: uppercase;
+    text-transform: lowercase;*/
+    text-transform: capitalize;
+    text-shadow: 10px 10px 3px red;
+}
